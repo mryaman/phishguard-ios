@@ -1,0 +1,31 @@
+# Xcode / macOS
+.DS_Store
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+build/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.perspectivev3
+!default.perspectivev3
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.resolved
+
+# CocoaPods / Carthage (kullanılmıyor ama ihtiyaten)
+Pods/
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/screenshots/
+
+# Diğer
+*.ipa
+*.dSYM.zip
+*.dSYM
